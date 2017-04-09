@@ -14,6 +14,7 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 |:------:|------|-------|-------------|---------|
 | E | d?about | | Shows generic information about me, and who made me. |
 | E | d?command_list | | Gives you a link to this page! |
+| O | d?update | | Pulls the code from GitHub and restarts the bot. |
 | E | d?github |  | Shows Dogbot's GitHub link. |
 | E | d?oauth | | Shows my OAuth (invite) link. | `d?invite`
 | O | d?stats | | Shows how many servers, channels, members I can see, and my uptime. |
