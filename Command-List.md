@@ -28,6 +28,7 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 |:------:|------|-------|-------------|---------|
 | E | d?feedback submit | `d?feedback submit <hello, ...>` | Submits feedback.
 | O | d?feedback block | `d?feedback block <someone>` | Blocks someone from submitting feedback.
+| O | d?feedback unblock | `d?feedback unblock <someone>` | Unblocks someone from submitting feedback.
 | O | d?feedback delete | `d?feedback delete <feedback_id>` | Deletes a feedback.
 | O | d?feedback from | `d?feedback from <someone>` | Shows all feedback from someone.
 | O | d?feedback purge | `d?feedback purge <someone>` | Deletes all feedback from a specific person.
