@@ -2,6 +2,7 @@
 Checks determine who can use a command.
 - `E`: Everyone can use this command!
 - `O`: Only the owner can use this command!
+- `M`: Moderator (special) command that needs special permissions from you and or the bot. Check the "Notes" column.
 
 ### Usage?
 Usage tells you how to use the command, obviously. If the column is blank, then it means
@@ -9,7 +10,7 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 
 ### Commands
 
-| Checks | Name | Usage | Description | Aliases |
+| Checks | Name | Usage | Description | Notes/Aliases |
 |:------:|------|-------|-------------|---------|
 | E | d?about | | Shows generic information about me, and who made me. |
 | E | d?github |  | Shows Dogbot's GitHub link. |
@@ -21,6 +22,17 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | O | d?reload | `d?reload <name>` | Reloads an extension. |
 | O | d?restart | | Restarts the bot. **Might not work.** | | `d?reboot`
 | O | d?shutdown | | Turns off the bot. | | `d?[poweroff,die,getout]`
+| E | d?dogfact | | Shows you a dog fact! |
+| E | d?shibe | | Shows you a magnificent Shiba Inu! |
+| E | d?wacky | `d?wacky [someone=yourself]` | Glitches your (or someone else's) avatar into something special. |
+| M | d?attentionseek | `d?attentionseek [replace=💩]` | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
+| M | d?ban | `d?ban <someone>` | Bans someone. | You and the bot need the "Ban Members" perm.
+| M | d?kick | `d?kick <someone>` | Kicks someone. | You and the bot need the "Kick Members" perm.
+| E | d?avatar | `d?avatar [someone=yourself]` | Shows someone's avatar. |
+| E | d?calc | `d?calc <expression>` | Evaluates a simple math expression. |
+| E | d?earliest | | Shows who in this server was the earliest to join Discord. |
+| E | d?joined | `d?joined [someone=yourself]` | Shows when someone joined this server, and Discord. |
+| E | d?pick | `d?pick <choice> [choice2, choice3, choice4...]` | Randomly picks from your choices. | `d?[random,choose]`
 
 #### Feedback Commands
 
