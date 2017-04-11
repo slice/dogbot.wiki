@@ -30,3 +30,7 @@ Check [this](https://github.com/sliceofcode/dogbot/wiki/Command-List#configurati
 | d?config set `<name>` `[value]` | Sets a configuration value. Use it like this: `d?config set blah`. The value is optional, most of the time you don't have to touch it unless the command's help says so
 | d?config get `<name>` | Gets the configuration value. Only useful when you are specifying the value in `d?config set`.
 | d?config remove `<name>` | Unsets a configuration value, which basically turns it off.
+
+## I need help with Dogbot/I found something wrong with Dogbot.
+
+Submit feedback. Run `d?feedback submit <your text here>`. I'll get back to you as soon as possible, so please allow DMs from server members, so Dogbot can contact you when I resolve your issue.
