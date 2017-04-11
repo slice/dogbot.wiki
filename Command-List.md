@@ -36,9 +36,22 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | d?joined | `d?joined [someone=yourself]` | Shows when someone joined this server, and Discord. |
 | E | d?pick | `d?pick <choice> [choice2, choice3, choice4...]` | Randomly picks from your choices. | `d?[random,choose]`
 
+#### Configuration commands
+
+**All of these commands require the `Manage Server` permission in your server.**
+
+| Checks | Name | Usage | Description | Notes/Aliases |
+|:------:|------|-------|-------------|---------|
+| M | d?config get | `d?config get <key>` | Views the value of a configuration key in this server.
+| M | d?config is_set | `d?config is_set <key>` | Checks if a configuration key is set in this server.
+| M | d?config list | | Lists all set configuration keys in this server.
+| M | d?config permitted | | Lists permitted configuration keys.
+| M | d?config remove | `d?config remove <key>` | Removes a set configuration key in this server.
+| M | d?config set | `d?config set <key> [value=on]` | Sets a configuration key in this server.
+
 #### Feedback Commands
 
-| Checks | Name | Usage | Description | Aliases |
+| Checks | Name | Usage | Description | Notes/Aliases |
 |:------:|------|-------|-------------|---------|
 | E | d?feedback submit | `d?feedback submit <hello, ...>` | Submits feedback.
 | O | d?feedback block | `d?feedback block <someone>` | Blocks someone from submitting feedback.
