@@ -38,11 +38,11 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 
 ### Moderation commands
 
-Because Moderation commands are complex, they require their own section.
+Because Moderation commands are complex, they require their own section. **In order for these commands to work, you must be considered a "dog moderator". See [Moderators](https://github.com/sliceofcode/dogbot/wiki/Moderators) for more information. The bot also needs the `Manage Roles` permission.** 
 
 #### `d?mute <someone> <time>`
 
-You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person has been muted, and it uses [human time](https://github.com/sliceofcode/dogbot/wiki/Human-time). If `unmute_announce` is set, then when the person is unmuted, their unmute will be announced in the channel that the moderator has run `d?mute` in. If you don't want to exclude any channels, just specify "none". For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
+You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person has been muted, and it uses [human time](https://github.com/sliceofcode/dogbot/wiki/Human-time). If `unmute_announce` is set, then when the person is eventually unmuted, their unmute will be announced in the channel that the moderator has run `d?mute` in. If you don't want to exclude any channels, just specify "none". For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
 
 #### `d?unmute <someone>`
 
