@@ -1,4 +1,0 @@
-- `woof_command_enabled`: Enables `dog, woof`!
-- `unmute_announce`: Announces unmutes in the channel that you muted the person in.
-- `mutesetup_disallow_read`: When executing `d?mute_setup`, it sets channels to have `Read Permissions` revoked by default, instead of just having `Send Messages` revoked by default.
-- `invisible_announce`: Makes Dogbot ~~bark~~ mention people when they talk while offline.
