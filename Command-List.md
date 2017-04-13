@@ -40,6 +40,8 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 
 **All of these commands require the `Manage Server` permission in your server.**
 
+`d?config` is equivalent to `d?cfg` (they are aliases)
+
 | Checks | Name | Usage | Description | Notes/Aliases |
 |:------:|------|-------|-------------|---------|
 | M | d?config get | `d?config get <key>` | Views the value of a configuration key in this server.
