@@ -31,6 +31,8 @@ Check [this](https://github.com/sliceofcode/dogbot/wiki/Command-List#configurati
 | d?config get `<name>` | Gets the configuration value. Only useful when you are specifying the value in `d?config set`.
 | d?config remove `<name>` | Unsets a configuration value, which basically turns it off.
 
+Check **[here](https://github.com/sliceofcode/dogbot/wiki/Configuration-Keys)** for a list of configurable keys and what they do.
+
 ## I need help with Dogbot/I found something wrong with Dogbot.
 
 Submit feedback. Run `d?feedback submit <your text here>`. I'll get back to you as soon as possible, so please allow DMs from server members, so Dogbot can contact you when I resolve your issue.
