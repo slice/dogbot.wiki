@@ -1,20 +1,20 @@
-### Checks?
+## Checks?
 Checks determine who can use a command.
 - `E`: Everyone can use this command!
 - `O`: Only the owner can use this command!
 - `M`: Moderator (special) command that needs special permissions from you and or the bot. Check the "Notes" column.
 
-### Usage?
+## Usage?
 Usage tells you how to use the command, obviously. If the column is blank, then it means
 that it takes nothing, just call the command by itself (type the name in chat)!
 
-### Commands
+## Commands
 
 | Checks | Name | Usage | Description | Notes/Aliases |
 |:------:|------|-------|-------------|---------|
 | E | d?about | | Shows generic information about me, and who made me. |
 | E | d?command_list | | Gives you a link to this page! |
-| O | d?update | | Pulls the code from GitHub and restarts the bot. |
+| O | d?update | | Updates my code from GitHub and restarts the bot. |
 | E | d?github |  | Shows Dogbot's GitHub link. |
 | E | d?oauth | | Shows my OAuth (invite) link. | `d?invite`
 | O | d?stats | | Shows how many servers, channels, members I can see, and my uptime. |
@@ -22,7 +22,7 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | d?ping | | Ping! |
 | E | d?prefixes | | Shows my command prefixes. |
 | O | d?reload | `d?reload <name>` | Reloads an extension. |
-| O | d?restart | | Restarts the bot. **Might not work.** | | `d?reboot`
+| O | d?restart | | Restarts the bot. | | `d?reboot`
 | O | d?shutdown | | Turns off the bot. | | `d?[poweroff,die,getout]`
 | E | d?dogfact | | Shows you a dog fact! |
 | E | d?shibe | | Shows you a magnificent Shiba Inu! |
@@ -36,7 +36,15 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | d?joined | `d?joined [someone=yourself]` | Shows when someone joined this server, and Discord. |
 | E | d?pick | `d?pick <choice> [choice2, choice3, choice4...]` | Randomly picks from your choices. | `d?[random,choose]`
 
-#### Configuration commands
+### Moderation commands
+
+Because Moderation commands are complex, they require their own section.
+
+#### `d?mute <someone> <time>`
+
+You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person has been muted. If `unmute_announce` is set, then when the person is unmuted, their unmute will be announced in the channel that the moderator has run `d?mute` in. For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
+
+### Configuration commands
 
 **All of these commands require the `Manage Server` permission in your server.**
 
@@ -51,11 +59,11 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | M | d?config remove | `d?config remove <key>` | Removes a set configuration key in this server.
 | M | d?config set | `d?config set <key> [value=on]` | Sets a configuration key in this server.
 
-#### Feedback Commands
+### Feedback Commands
 
 | Checks | Name | Usage | Description | Notes/Aliases |
 |:------:|------|-------|-------------|---------|
-| E | d?feedback submit | `d?feedback submit <hello, ...>` | Submits feedback.
+| E | d?feedback submit | `d?feedback submit <hello, ...>` | Submits feedback. | This command will not work (or show) if feedback is disabled globally.
 | O | d?feedback block | `d?feedback block <someone>` | Blocks someone from submitting feedback.
 | O | d?feedback unblock | `d?feedback unblock <someone>` | Unblocks someone from submitting feedback.
 | O | d?feedback delete | `d?feedback delete <feedback_id>` | Deletes a feedback.
