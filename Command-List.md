@@ -54,7 +54,7 @@ TODO
 
 ### Configuration commands
 
-**All of these commands require the `Manage Server` permission in your server.**
+**All of these commands require the `Manage Server` permission in your server.** See [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration) for more help regarding server-specific configuration.
 
 `d?config` is equivalent to `d?cfg` (they are aliases)
 
