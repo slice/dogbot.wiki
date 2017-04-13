@@ -1,5 +1,3 @@
-# FAQ
-
 Frequently answered questions (and their answers).
 
 ## What is dogbot's purpose?
