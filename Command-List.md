@@ -50,7 +50,11 @@ Unmutes someone immediately. If they are on a `d?mute` timer, it is cancelled im
 
 #### `d?mute_setup`
 
-TODO
+Sets up the "Muted" role if it doesn't exist, and sets up channel overrides for all channels. By default, the channel overrides deny the `Send Messages` permission for all channels.
+
+If you wish to deny the `Read Messages` permission if someone is muted, ensure that `mutesetup_disallow_read` is set before running `d?mute_setup`. If it is set, then you will be prompted for a list of channels that will not have `Read Messages` denied, but still have `Send Messages` denied. This is because some useful channels such as `#announcements` still deserve to be read, for example.
+
+For even more information on this topic, run `d?help mute_setup`. The mute setup process is detailed. **Be sure to read everything.**
 
 ### Configuration commands
 
