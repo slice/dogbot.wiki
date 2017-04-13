@@ -4,6 +4,10 @@ Frequently answered questions (and their answers).
 
 Nothing, really. Dogbot is my "main" Discord bot that I am developing, and will be constantly updated with new features. It is a *generic bot* that isn't meant for one purpose, but it has many commands and features that fit into many categories.
 
+## Who is dogbot targeted towards?
+
+Dogbot is targeted towards experienced bot users and competent server owners. You should know what a parameter is, and have a good understanding of Discord's permission system.
+
 ## What features are upcoming?/What bugs are going to be fixed?
 
 Check Dogbot's [project page.](https://github.com/sliceofcode/dogbot/projects)
