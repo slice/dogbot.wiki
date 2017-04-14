@@ -28,8 +28,6 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | d?shibe | | Shows you a magnificent Shiba Inu! |
 | E | d?wacky | `d?wacky [someone=yourself]` | Glitches your (or someone else's) avatar into something special. |
 | M | d?attentionseek | `d?attentionseek [replace=💩]` | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
-| M | d?ban | `d?ban <someone>` | Bans someone. | You and the bot need the "Ban Members" perm.
-| M | d?kick | `d?kick <someone>` | Kicks someone. | You and the bot need the "Kick Members" perm.
 | E | d?avatar | `d?avatar [someone=yourself]` | Shows someone's avatar. |
 | E | d?calc | `d?calc <expression>` | Evaluates a simple math expression. |
 | E | d?earliest | | Shows who in this server was the earliest to join Discord. |
@@ -55,6 +53,18 @@ Sets up the "Muted" role if it doesn't exist, and sets up channel overrides for 
 If you wish to deny the `Read Messages` permission if someone is muted, ensure that `mutesetup_disallow_read` is set before running `d?mute_setup`. If it is set, then you will be prompted for a list of channels that will not have `Read Messages` denied, but still have `Send Messages` denied. This is because some useful channels such as `#announcements` still deserve to be read, for example.
 
 For even more information on this topic, run `d?help mute_setup`. The mute setup process is detailed. **Be sure to read everything.**
+
+#### `d?kick <someone>`
+
+**THIS COMMAND IS SPECIAL and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Kick Members` permission.
+
+Kicks someone from the server.
+
+#### `d?ban <someone>`
+
+**THIS COMMAND IS SPECIAL and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Ban Members` permission.
+
+Bans someone from the server.
 
 ### Configuration commands
 
