@@ -1,4 +1,4 @@
-Dogbot is smart and only allows users to run `d?mute` and other commands when they are considered a "dog moderator" (dogmod).
+Dogbot is smart and only allows users to run `d?mute` and other moderation related commands when they are considered a "dog moderator" (dogmod).
 
 You are considered a "dog moderator" if you have a role that is named:
 - `Moderator`, `Mod`, `moderator`, `mod`: Classic moderator role names.
