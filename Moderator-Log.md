@@ -10,4 +10,4 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
 
 ## Easy setup
 
-Run `d?setup_modlog`. This command will create a `#mod-log` channel in your server and will walk you through the process. The bot needs `Manage Channels` and you will need `Manage Server` in order to run this.
+Run `d?modlog_setup`. This command will create a `#mod-log` channel in your server and will walk you through the process. The bot needs `Manage Channels` and you will need `Manage Server` in order to run this.
