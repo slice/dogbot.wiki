@@ -36,15 +36,17 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 
 ### Moderation commands
 
-Because Moderation commands are complex, they require their own section. **In order for these commands to work, you must be considered a "dog moderator". See [Moderators](https://github.com/sliceofcode/dogbot/wiki/Moderators) for more information. The bot also needs the `Manage Roles` permission.** 
+Because Moderation commands are complex, they require their own section. **In order for these commands to work, you must be considered a "dog moderator". See [Moderators](https://github.com/sliceofcode/dogbot/wiki/Moderators) for more information.**
 
 #### `d?mute <someone> <time>`
 
 You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person has been muted, and it uses [human time](https://github.com/sliceofcode/dogbot/wiki/Human-time). If `unmute_announce` is set, then when the person is eventually unmuted, their unmute will be announced in the channel that the moderator has run `d?mute` in. If you don't want to exclude any channels, just specify "none". For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
 
+The bot also needs the `Manage Roles` permission.
+
 #### `d?unmute <someone>`
 
-Unmutes someone immediately. If they are on a `d?mute` timer, it is cancelled immediately.
+Unmutes someone immediately. If they are on a `d?mute` timer, it is cancelled immediately. The bot also needs the `Manage Roles` permission.
 
 #### `d?mute_setup`
 
@@ -53,6 +55,8 @@ Sets up the "Muted" role if it doesn't exist, and sets up channel overrides for 
 If you wish to deny the `Read Messages` permission if someone is muted, ensure that `mutesetup_disallow_read` is set before running `d?mute_setup`. If it is set, then you will be prompted for a list of channels that will not have `Read Messages` denied, but still have `Send Messages` denied. This is because some useful channels such as `#announcements` still deserve to be read, for example.
 
 For even more information on this topic, run `d?help mute_setup`. The mute setup process is detailed. **Be sure to read everything.**
+
+The bot also needs the `Manage Roles` and `Manage Roles` permissions.
 
 #### `d?kick <someone>`
 
