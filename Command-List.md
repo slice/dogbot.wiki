@@ -10,29 +10,29 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 
 ## Commands
 
-| Checks | Name | Usage | Description | Notes/Aliases |
-|:------:|------|-------|-------------|---------|
-| E | d?about | | Shows generic information about me, and who made me. |
-| E | d?command_list | | Gives you a link to this page! |
-| O | d?update | | Updates my code from GitHub and restarts the bot. |
-| E | d?github |  | Shows Dogbot's GitHub link. |
-| E | d?oauth | | Shows my OAuth (invite) link. | `d?invite`
-| O | d?stats | | Shows how many servers, channels, members I can see, and my uptime. |
-| O | d?eval | ``d?eval `<code>` `` | Evaluates a Python expression. |
-| E | d?ping | | Ping! |
-| E | d?prefixes | | Shows my command prefixes. |
-| O | d?reload | `d?reload <name>` | Reloads an extension. |
-| O | d?restart | | Restarts the bot. | | `d?reboot`
-| O | d?shutdown | | Turns off the bot. | | `d?[poweroff,die,getout]`
-| E | d?dogfact | | Shows you a dog fact! |
-| E | d?shibe | | Shows you a magnificent Shiba Inu! |
-| E | d?wacky | `d?wacky [someone=yourself]` | Glitches your (or someone else's) avatar into something special. |
-| M | d?attentionseek | `d?attentionseek [replace=💩]` | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
-| E | d?avatar | `d?avatar [someone=yourself]` | Shows someone's avatar. |
-| E | d?calc | `d?calc <expression>` | Evaluates a simple math expression. |
-| E | d?earliest | | Shows who in this server was the earliest to join Discord. |
-| E | d?joined | `d?joined [someone=yourself]` | Shows when someone joined this server, and Discord. |
-| E | d?pick | `d?pick <choice> [choice2, choice3, choice4...]` | Randomly picks from your choices. | `d?[random,choose]`
+| Checks | Usage | Description | Notes/Aliases |
+|:------:|-------|-------------|---------------|
+| E | d?about | Shows generic information about me, and who made me. |
+| E | d?command_list | Gives you a link to this page! |
+| O | d?update | Updates my code from GitHub and restarts the bot. |
+| E | d?github | Shows Dogbot's GitHub link. |
+| E | d?oauth | Shows my OAuth (invite) link. | `d?invite`
+| O | d?stats | Shows how many servers, channels, members I can see, and my uptime. |
+| O | d?eval <code> | Evaluates a Python expression. Needs backticks. |
+| E | d?ping | Ping! |
+| E | d?prefixes | Shows my command prefixes. |
+| O | d?reload <name> | Reloads an extension. |
+| O | d?restart | Restarts the bot. | | `d?reboot`
+| O | d?shutdown | Turns off the bot. | | `d?[poweroff,die,getout]`
+| E | d?dogfact | Shows you a dog fact! |
+| E | d?shibe | Shows you a magnificent Shiba Inu! |
+| E | d?wacky [someone=yourself] | Glitches your (or someone else's) avatar into something special. |
+| M | d?attentionseek [replace=💩] | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
+| E | d?avatar [someone=yourself] | Shows someone's avatar. |
+| E | d?calc <expression> | Evaluates a simple math expression. |
+| E | d?earliest | Shows who in this server was the earliest to join Discord. |
+| E | d?joined [someone=yourself] | Shows when someone joined this server, and Discord. |
+| E | d?pick <choice>, [choice], ... | Randomly picks from your choices. | `d?[random,choose]`
 
 ### Moderation commands
 
@@ -72,25 +72,25 @@ Bans someone from the server.
 
 `d?config` is equivalent to `d?cfg` (they are aliases)
 
-| Checks | Name | Usage | Description | Notes/Aliases |
-|:------:|------|-------|-------------|---------|
-| M | d?config get | `d?config get <key>` | Views the value of a configuration key in this server.
-| M | d?config is_set | `d?config is_set <key>` | Checks if a configuration key is set in this server.
-| M | d?config list | | Lists all set configuration keys in this server.
-| M | d?config permitted | | Lists permitted configuration keys.
-| M | d?config remove | `d?config remove <key>` | Removes a set configuration key in this server.
-| M | d?config set | `d?config set <key> [value=on]` | Sets a configuration key in this server.
+| Checks | Usage | Description | Notes/Aliases |
+|:------:|-------|-------------|---------------|
+| M | d?config get <key> | Views the value of a configuration key in this server.
+| M | d?config is_set <key> | Checks if a configuration key is set in this server.
+| M | d?config list | Lists all set configuration keys in this server.
+| M | d?config permitted | Lists permitted configuration keys.
+| M | d?config remove <key> | Removes a set configuration key in this server.
+| M | d?config set <key> [value=on] | Sets a configuration key in this server.
 
 ### Feedback Commands
 
-| Checks | Name | Usage | Description | Notes/Aliases |
-|:------:|------|-------|-------------|---------|
-| E | d?feedback submit | `d?feedback submit <hello, ...>` | Submits feedback. | This command will not work (or show) if feedback is disabled globally.
-| O | d?feedback block | `d?feedback block <someone>` | Blocks someone from submitting feedback.
-| O | d?feedback unblock | `d?feedback unblock <someone>` | Unblocks someone from submitting feedback.
-| O | d?feedback delete | `d?feedback delete <feedback_id>` | Deletes a feedback.
-| O | d?feedback from | `d?feedback from <someone>` | Shows all feedback from someone.
-| O | d?feedback purge | `d?feedback purge <someone>` | Deletes all feedback from a specific person.
-| O | d?feedback recent | `d?feedback recent [n=5]` | Shows recent feedback.
-| O | d?feedback respond | `d?feedback respond <someone> <hello, ...>` | Responds to someone's feedback.
-| O | d?feedback stats | | Shows feedback statistics.
+| Checks | Usage | Description | Notes/Aliases |
+|:------:|-------|-------------|---------------|
+| E | d?feedback submit <hello, ...>` | Submits feedback. | This command will not work (or show) if feedback is disabled globally.
+| O | d?feedback block <someone> | Blocks someone from submitting feedback.
+| O | d?feedback unblock <someone> | Unblocks someone from submitting feedback.
+| O | d?feedback delete <feedback_id> | Deletes a feedback.
+| O | d?feedback from <someone> | Shows all feedback from someone.
+| O | d?feedback purge <someone> | Deletes all feedback from a specific person.
+| O | d?feedback recent [n=5] | Shows recent feedback.
+| O | d?feedback respond <someone> hello... | Responds to someone's feedback.
+| O | d?feedback stats | Shows feedback statistics.
