@@ -9,7 +9,7 @@ You specify times like this: `00mo00w00d00h00m00s`. Internally, this is called "
 
 ## About long times
 
-It isn't recommended to use long times because the bot goes down periodically every day for updates (this bot is in rapid development). This means that the timer resets and the person may be unmuted immediately.
+It isn't recommended to use long times because the bot goes down periodically every day for updates (this bot is in rapid development). This means that the timer resets and the person will never be unmuted by the bot, requiring human intervention.
 
 ## Examples
 
