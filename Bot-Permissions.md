@@ -1,1 +1,1 @@
-It is highly recommended that the bot is an `Administrator`. This can avoid many permission problems that may occur.
+It is highly recommended that the bot is an `Administrator`. This can avoid many permission problems that may occur. I never test the bot with individual permissions, only with the bot having `Administrator` (full permissions). Chances are, the invite (OAuth link) you used already had `Administrator` ticked.
