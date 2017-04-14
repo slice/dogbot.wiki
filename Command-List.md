@@ -18,7 +18,7 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | d?github | Shows Dogbot's GitHub link. |
 | E | d?oauth | Shows my OAuth (invite) link. | `d?invite`
 | O | d?stats | Shows how many servers, channels, members I can see, and my uptime. |
-| O | d?eval <code> | Evaluates a Python expression. Needs backticks. |
+| O | d?eval `<code>` | Evaluates a Python expression. Needs backticks. |
 | E | d?ping | Ping! |
 | E | d?prefixes | Shows my command prefixes. |
 | O | d?reload <name> | Reloads an extension. |
