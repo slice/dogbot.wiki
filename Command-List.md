@@ -1,7 +1,7 @@
 ## Checks?
 Checks determine who can use a command.
 - `E`: Everyone can use this command!
-- `O`: Only the owner can use this command!
+- `O`: Only the owner of the bot can use this command!
 - `M`: Moderator (special) command that needs special permissions from you and or the bot. Check the "Notes" column.
 
 ## Usage?
