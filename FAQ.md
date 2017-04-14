@@ -28,3 +28,7 @@ If a command does nothing, these scenarios are possible:
 
 For detailed information on commands, check the [Command List](https://github.com/sliceofcode/dogbot/wiki/Command-List).
 If the command does not show when running `d?help`, then scenarios 2, 3, or 4 are taking place.
+
+## How do I disable a command in my server?
+
+Use `d?disable <name>` and `d?enable <name>`.
