@@ -70,6 +70,10 @@ Kicks someone from the server.
 
 Bans someone from the server.
 
+#### `d?modlog_setup`
+
+See [Moderator Log](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log).
+
 ### Configuration commands
 
 **All of these commands require the `Manage Server` permission in your server.** See [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration) for more help regarding server-specific configuration.
