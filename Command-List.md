@@ -70,7 +70,7 @@ Kicks someone from the server.
 
 Bans someone from the server.
 
-#### `d?modlog_setup`
+#### `d?setup_modlog`
 
 See [Moderator Log](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log).
 
