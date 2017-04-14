@@ -12,28 +12,28 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 
 | Checks | Usage | Description | Notes/Aliases |
 |:------:|-------|-------------|---------------|
-| E | d?about | Shows generic information about me, and who made me. |
-| E | d?command_list | Gives you a link to this page! |
-| O | d?update | Updates my code from GitHub and restarts the bot. |
-| E | d?github | Shows Dogbot's GitHub link. |
-| E | d?oauth | Shows my OAuth (invite) link. | `d?invite`
-| O | d?stats | Shows how many servers, channels, members I can see, and my uptime. |
-| O | d?eval `<code>` | Evaluates a Python expression. Needs backticks. |
-| E | d?ping | Ping! |
-| E | d?prefixes | Shows my command prefixes. |
-| O | d?reload <name> | Reloads an extension. |
-| O | d?restart | Restarts the bot. | | `d?reboot`
-| O | d?shutdown | Turns off the bot. | | `d?[poweroff,die,getout]`
-| E | d?dogfact | Shows you a dog fact! |
-| E | d?shibe | Shows you a magnificent Shiba Inu! |
-| E | d?wacky [someone=yourself] | Glitches your (or someone else's) avatar into something special. |
-| M | d?attentionseek [replace=💩] | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
-| E | d?avatar [someone=yourself] | Shows someone's avatar. |
-| E | d?calc <expression> | Evaluates a simple math expression. |
-| E | d?earliest | Shows who in this server was the earliest to join Discord. |
-| E | d?joined [someone=yourself] | Shows when someone joined this server, and Discord. |
-| E | d?pick <choice>, [choice], ... | Randomly picks from your choices. | `d?[random,choose]`
-| E | d?anime <search> | Searches for anime.
+| E | `d?about` | Shows generic information about me, and who made me. |
+| E | `d?command_list` | Gives you a link to this page! |
+| O | `d?update` | Updates my code from GitHub and restarts the bot. |
+| E | `d?github` | Shows Dogbot's GitHub link. |
+| E | `d?oauth` | Shows my OAuth (invite) link. | `d?invite`
+| O | `d?stats` | Shows how many servers, channels, members I can see, and my uptime. |
+| O | ``d?eval `<code>` `` | Evaluates a Python expression. Needs backticks. |
+| E | `d?ping` | Ping! |
+| E | `d?prefixes` | Shows my command prefixes. |
+| O | `d?reload <name>` | Reloads an extension. |
+| O | `d?restart` | Restarts the bot. | | `d?reboot`
+| O | `d?shutdown` | Turns off the bot. | | `d?[poweroff,die,getout]`
+| E | `d?dogfact` | Shows you a dog fact! |
+| E | `d?shibe` | Shows you a magnificent Shiba Inu! |
+| E | `d?wacky [someone=yourself]` | Glitches your (or someone else's) avatar into something special. |
+| M | `d?attentionseek [replace=💩]` | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
+| E | `d?avatar [someone=yourself]` | Shows someone's avatar. |
+| E | `d?calc <expression>` | Evaluates a simple math expression. |
+| E | `d?earliest` | Shows who in this server was the earliest to join Discord. |
+| E | `d?joined [someone=yourself]` | Shows when someone joined this server, and Discord. |
+| E | `d?pick <choice>, [choice], ...` | Randomly picks from your choices. | `d?[random,choose]`
+| E | `d?anime <search>` | Searches for anime.
 
 ### Moderation commands
 
