@@ -56,13 +56,13 @@ For even more information on this topic, run `d?help mute_setup`. The mute setup
 
 #### `d?kick <someone>`
 
-**THIS COMMAND IS SPECIAL and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Kick Members` permission.
+**THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Kick Members` permission.
 
 Kicks someone from the server.
 
 #### `d?ban <someone>`
 
-**THIS COMMAND IS SPECIAL and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Ban Members` permission.
+**THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Ban Members` permission.
 
 Bans someone from the server.
 
