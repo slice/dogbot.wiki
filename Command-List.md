@@ -75,6 +75,14 @@ Bans someone from the server.
 
 See [Moderator Log](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log).
 
+#### `d?enable <name>`
+
+Enables a command in this server.
+
+#### `d?disable <name>`
+
+Disables a command in this server.
+
 ### Configuration commands
 
 **All of these commands require the `Manage Server` permission in your server.** See [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration) for more help regarding server-specific configuration.
