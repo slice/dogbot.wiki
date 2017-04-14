@@ -33,6 +33,7 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | d?earliest | Shows who in this server was the earliest to join Discord. |
 | E | d?joined [someone=yourself] | Shows when someone joined this server, and Discord. |
 | E | d?pick <choice>, [choice], ... | Randomly picks from your choices. | `d?[random,choose]`
+| E | d?anime <search> | Searches for anime.
 
 ### Moderation commands
 
