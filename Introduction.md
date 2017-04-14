@@ -22,14 +22,7 @@ Don't worry about memorizing the conditions as they are all laid out in the [com
  
 ## How do I configure things?
 
-Check [this](https://github.com/sliceofcode/dogbot/wiki/Command-List#configuration-commands). You need the `Manage Server` permission in order to run the configuration commands. If you don't feel like staring at the list, here's a rundown.
-
-| Name | Description |
-|------|-------------|
-| d?config permitted | Shows what you can set. Run this first.
-| d?config set `<name>` `[value]` | Sets a configuration value. Use it like this: `d?config set blah`. The value is optional, most of the time you don't have to touch it unless the command's help says so
-| d?config get `<name>` | Gets the configuration value. Only useful when you are specifying the value in `d?config set`.
-| d?config remove `<name>` | Unsets a configuration value, which basically turns it off.
+Go [here](https://github.com/sliceofcode/dogbot/wiki/Command-List#configuration-commands) for a list of the configuration commands. You need the `Manage Server` permission in order to run the configuration commands. If you don't feel like staring at the list, here's a rundown.
 
 Check [here](https://github.com/sliceofcode/dogbot/wiki/Configuration) for a list of configurable keys and what they do.
 
