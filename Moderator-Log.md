@@ -7,3 +7,7 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
 - When a member is unbanned
 - When a channel is created
 - When a channel is deleted
+
+## Easy setup
+
+Run `d?setup_modlog`. This command will create a `#mod-log` channel in your server and will walk you through the process. The bot needs `Manage Channels` and you will need `Manage Server` in order to run this.
