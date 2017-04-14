@@ -1,0 +1,1 @@
+It is highly recommended that the bot is an `Administrator`. This can avoid many permission problems that may occur.
