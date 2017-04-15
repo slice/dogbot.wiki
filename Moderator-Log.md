@@ -9,6 +9,7 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
 - When a channel is deleted
 - When a member is muted by a moderator (through use of `d?mute`)
 - When a member is forcefully unmuted by a moderator (through use of `d?unmute`)
+- When a message is deleted
 
 ## Easy setup
 
