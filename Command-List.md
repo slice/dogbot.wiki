@@ -36,25 +36,27 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 | E | `d?anime <search>` | Searches for anime.
 | E | `d?urban <query>` | Searches for Urban Dictionary definitions.
 
-### Moderation commands
+---
+
+## Moderation commands
 
 Because Moderation commands are complex, they require their own section. **In order for these commands to work, you must be considered a "dog moderator". See [Moderators](https://github.com/sliceofcode/dogbot/wiki/Moderators) for more information.**
 
-#### `d?mute <someone> <time>`
+### `d?mute <someone> <time>`
 
 You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person has been muted, and it uses [human time](https://github.com/sliceofcode/dogbot/wiki/Human-time). If `unmute_announce` is set, then when the person is eventually unmuted, their unmute will be announced in the channel that the moderator has run `d?mute` in. If you don't want to exclude any channels, just specify "none". For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
 
 The bot also needs the `Manage Roles` permission.
 
-#### `d?unmute <someone>`
+### `d?unmute <someone>`
 
 Unmutes someone immediately. If they are on a `d?mute` timer, it is cancelled immediately. The bot also needs the `Manage Roles` permission.
 
-#### `d?purge <n>`
+### `d?purge <n>`
 
 Purges the last `<n>` messages. The command message you sent will be deleted, too.
 
-#### `d?mute_setup`
+### `d?mute_setup`
 
 Sets up the "Muted" role if it doesn't exist, and sets up channel overrides for all channels. By default, the channel overrides deny the `Send Messages` permission for all channels.
 
@@ -64,43 +66,45 @@ For even more information on this topic, run `d?help mute_setup`. The mute setup
 
 The bot also needs the `Manage Roles` and `Manage Roles` permissions.
 
-#### `d?kick <someone>`
+### `d?kick <someone>`
 
 **THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Kick Members` permission.
 
 Kicks someone from the server.
 
-#### `d?ban <someone>`
+### `d?ban <someone>`
 
 **THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Ban Members` permission.
 
 Bans someone from the server.
 
-#### `d?vanity <name>`
+### `d?vanity <name>`
 
 Creates a vanity role. A vanity role is a role that has no special permissions (no permissions at all, the member inherits their permissions from @everyone).
 
-#### `d?block <someone>`
+### `d?block <someone>`
 
 Blocks someone from your channel by creating a permission overwrite. Any existing permission overwrite will be retained.
 
-#### `d?unblock <someone>`
+### `d?unblock <someone>`
 
 Unblocks someone from your channel by modifying their permission overwrite. Any other permission overwrite properties that weren't related to the block will be retained.
 
-#### `d?modlog_setup`
+### `d?modlog_setup`
 
 See [Moderator Log](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log).
 
-#### `d?enable <name>`
+### `d?enable <name>`
 
 Enables a command in this server.
 
-#### `d?disable <name>`
+### `d?disable <name>`
 
 Disables a command in this server.
 
-### Configuration commands
+---
+
+## Configuration commands
 
 **All of these commands require the `Manage Server` permission in your server.** See [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration) for more help regarding server-specific configuration.
 
@@ -115,16 +119,45 @@ Disables a command in this server.
 | M | d?config remove <key> | Removes a set configuration key in this server.
 | M | d?config set <key> [value=on] | Sets a configuration key in this server.
 
-### Feedback Commands
+---
 
-| Checks | Usage | Description | Notes/Aliases |
-|:------:|-------|-------------|---------------|
-| E | d?feedback submit <hello, ...>` | Submits feedback. | This command will not work (or show) if feedback is disabled globally.
-| O | d?feedback block <someone> | Blocks someone from submitting feedback.
-| O | d?feedback unblock <someone> | Unblocks someone from submitting feedback.
-| O | d?feedback delete <feedback_id> | Deletes a feedback.
-| O | d?feedback from <someone> | Shows all feedback from someone.
-| O | d?feedback purge <someone> | Deletes all feedback from a specific person.
-| O | d?feedback recent [n=5] | Shows recent feedback.
-| O | d?feedback respond <someone> hello... | Responds to someone's feedback.
-| O | d?feedback stats | Shows feedback statistics.
+## Feedback Commands
+
+### `d?feedback submit <hello, ...>`
+
+Submits feedback.
+This command will not work (or show) if feedback is disabled globally.
+
+### **The following commands are only available to the owner of the bot:**
+
+### `d?feedback block <someone>`
+
+Blocks someone from submitting feedback.
+
+### `d?feedback unblock <someone>`
+
+Unblocks someone from submitting feedback.
+
+### `d?feedback delete <feedback_id>`
+
+Deletes a feedback.
+
+### `d?feedback from <someone>`
+
+Shows all feedback from someone.
+
+### `d?feedback purge <someone>`
+
+Deletes all feedback from a specific person.
+
+### `d?feedback recent [n=5]`
+
+Shows recent feedback.
+
+### `d?feedback respond <someone> hello...`
+
+Responds to someone's feedback.
+
+### `d?feedback stats`
+
+Shows feedback statistics.
