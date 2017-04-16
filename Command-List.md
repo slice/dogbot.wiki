@@ -50,6 +50,9 @@ Shows you when someone joined this server, and when they registered on Discord.
 
 Randomly picks from your choices.
 
+### `d?jisho <word>`
+Searches Jisho (Japanese dictionary) for word definitions.
+
 ### `d?anime <query>`
 Searches MyAnimeList for anime.
 
