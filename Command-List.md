@@ -49,6 +49,10 @@ The bot also needs the `Manage Roles` permission.
 
 Unmutes someone immediately. If they are on a `d?mute` timer, it is cancelled immediately. The bot also needs the `Manage Roles` permission.
 
+#### `d?purge <n>`
+
+Purges the last `<n>` messages. The command message you sent will be deleted, too.
+
 #### `d?mute_setup`
 
 Sets up the "Muted" role if it doesn't exist, and sets up channel overrides for all channels. By default, the channel overrides deny the `Send Messages` permission for all channels.
@@ -70,6 +74,18 @@ Kicks someone from the server.
 **THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Ban Members` permission.
 
 Bans someone from the server.
+
+#### `d?vanity <name>`
+
+Creates a vanity role. A vanity role is a role that has no special permissions (no permissions at all, the member inherits their permissions from @everyone).
+
+#### `d?block <someone>`
+
+Blocks someone from your channel by creating a permission overwrite. Any existing permission overwrite will be retained.
+
+#### `d?unblock <someone>`
+
+Unblocks someone from your channel by modifying their permission overwrite. Any other permission overwrite properties that weren't related to the block will be retained.
 
 #### `d?modlog_setup`
 
