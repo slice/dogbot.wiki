@@ -1,56 +1,94 @@
-## Checks?
-Checks determine who can use a command.
-- `E`: Everyone can use this command!
-- `M`: Moderator (special) command that needs special permissions from you and or the bot. Check the "Notes" column.
+## General
+### `d?about`
+Shows information about me, like my Python version, current git revision, and who made me.
 
-## Usage?
-Usage tells you how to use the command, obviously. If the column is blank, then it means
-that it takes nothing, just call the command by itself (type the name in chat)!
+### `d?command_list`
+Gives you a link to my command page.
 
-## Commands
+### `d?github`
+#### Aliases
+- `d?git`
+- `d?source`
+- `d?source_code`
 
-| Checks | Usage | Description | Notes/Aliases |
-|:------:|-------|-------------|---------------|
-| E | `d?about` | Shows generic information about me, and who made me. |
-| E | `d?command_list` | Gives you a link to this page! |
-| E | `d?github` | Shows Dogbot's GitHub link. |
-| E | `d?oauth` | Shows my OAuth (invite) link. | `d?invite`
-| E | `d?stats` | Shows how many servers, channels, members I can see, and my uptime. |
-| E | `d?ping` | Ping! |
-| E | `d?prefixes` | Shows my command prefixes. |
-| E | `d?dogfact` | Shows you a dog fact! |
-| E | `d?shibe` | Shows you a magnificent Shiba Inu! |
-| E | `d?wacky [someone=yourself]` | Glitches your (or someone else's) avatar into something special. |
-| M | `d?attentionseek [replace=💩]` | Replaces people whose nicknames start with `!`. | You need the "Manage Server" perm. The bot needs the "Manage Nicknames" perm.
-| E | `d?avatar [someone=yourself]` | Shows someone's avatar. |
-| E | `d?calc <expression>` | Evaluates a simple math expression. |
-| E | `d?earliest` | Shows who in this server was the earliest to join Discord. |
-| E | `d?joined [someone=yourself]` | Shows when someone joined this server, and Discord. |
-| E | `d?pick <choice>, [choice], ...` | Randomly picks from your choices. | `d?[random,choose]`
-| E | `d?anime <search>` | Searches for anime.
-| E | `d?urban <query>` | Searches for Urban Dictionary definitions.
+Shows my GitHub link.
 
----
+### `d?oauth`
+#### Aliases
+- `d?invite`
 
-## Moderation commands
+Shows my OAuth (invitation) link.
 
-Because Moderation commands are complex, they require their own section. **In order for these commands to work, you must be considered a "dog moderator". See [Moderators](https://github.com/sliceofcode/dogbot/wiki/Moderators) for more information.**
+### `d?stats`
+Shows my statistics, like how many channels, servers, and server members I can see.
+
+### `d?ping`
+Replies with "Pong!" Mostly just used to check if the bot is online and functioning correctly.
+
+### `d?prefixes`
+Shows all of the command prefixes that you can use.
+
+### `d?wacky [someone=yourself]`
+Glitches/color shifts someone's avatar badly.
+
+### `d?avatar [someone=yourself]`
+Gives you a link to/shows you someone's avatar.
+
+### `d?calc <expression>`
+Evaluates a simple math expression.
+
+### `d?earliest`
+Shows you who in this server was the earliest to join Discord.
+
+### `d?joined [someone=yourself]`
+Shows you when someone joined this server, and when they registered on Discord.
+
+### `d?pick`
+#### Aliases
+- `d?random`
+- `d?choose`
+
+Randomly picks from your choices.
+
+### `d?anime <query>`
+Searches MyAnimeList for anime.
+
+### `d?urban <query>`
+Searches UrbanDictionary for word definitions.
+
+## Moderation
+### `d?attentionseek [replace=poop emoji]`
+**You need:** Manage Server
+
+**Bot needs:** Manage Nicknames
+
+Replaces people whose names start with !, also known as attention seekers because having ! as your name makes you appear at the top of member lists.
 
 ### `d?mute <someone> <time>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
 
-You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person has been muted, and it uses [human time](https://github.com/sliceofcode/dogbot/wiki/Human-time). If `unmute_announce` is set, then when the person is eventually unmuted, their unmute will be announced in the channel that the moderator has run `d?mute` in. If you don't want to exclude any channels, just specify "none". For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
+**Bot needs:** Manage Roles
 
-The bot also needs the `Manage Roles` permission.
+You can use this command to temporarily mute someone. The time parameter of the command allows you to specify the amount of time that the person will spend muted, and it uses [human time](https://github.com/sliceofcode/dogbot/wiki/Human-time). If unmute_announce is set, then when the person is eventually unmuted, their unmute will be announced in the channel that the moderator has run d?mute in. For more information, see [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration).
 
 ### `d?unmute <someone>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
 
-Unmutes someone immediately. If they are on a `d?mute` timer, it is cancelled immediately. The bot also needs the `Manage Roles` permission.
+**Bot needs:** Manage Roles
+
+Unmutes a muted member prematurely.
 
 ### `d?purge <n>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
 
-Purges the last `<n>` messages. The command message you sent will be deleted, too.
+**Bot needs:** Manage Messages, Read Message History'
+
+Deletes the last `<n>` messages. The command message you sent will be deleted, too.
 
 ### `d?mute_setup`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Messages
 
 Sets up the "Muted" role if it doesn't exist, and sets up channel overrides for all channels. By default, the channel overrides deny the `Send Messages` permission for all channels.
 
@@ -58,66 +96,90 @@ If you wish to deny the `Read Messages` permission if someone is muted, ensure t
 
 For even more information on this topic, run `d?help mute_setup`. The mute setup process is detailed. **Be sure to read everything.**
 
-The bot also needs the `Manage Roles` and `Manage Roles` permissions.
+### `d?kick`
+**You need:** Kick Members
 
-### `d?kick <someone>`
-
-**THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Kick Members` permission.
+**Bot needs:** Kick Members
 
 Kicks someone from the server.
 
-### `d?ban <someone>`
+### `d?ban [days_delete=0]`
+**You need:** Ban Members
 
-**THIS COMMAND IS SPECIAL** and you do not need to be considered a "Dog Moderator". However, you **and the bot** must have the `Ban Members` permission.
+**Bot needs:** Ban Members
 
-Bans someone from the server.
+Bans someone.
 
 ### `d?vanity <name>`
+**You need:** Manage Roles
+
+**Bot needs:** Manage Roles
 
 Creates a vanity role. A vanity role is a role that has no special permissions (no permissions at all, the member inherits their permissions from @everyone).
 
-### `d?block <someone>`
+### `d?block`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Roles
 
 Blocks someone from your channel by creating a permission overwrite. Any existing permission overwrite will be retained.
 
-### `d?unblock <someone>`
+### `d?unblock`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Roles
 
 Unblocks someone from your channel by modifying their permission overwrite. Any other permission overwrite properties that weren't related to the block will be retained.
 
 ### `d?modlog_setup`
+**You need:** Manage Server
+
+**Bot needs:** Manage Channels
 
 See [Moderator Log](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log).
 
-### `d?enable <name>`
+### `d?enable`
+**You need:** Dogbot Moderator
 
-Enables a command in this server.
+Enables a Dogbot command in this server.
 
-### `d?disable <name>`
+### `d?disable`
+**You need:** Dogbot Moderator
 
-Disables a command in this server.
+Disables a Dogbot command in this server.
 
----
+## Configuration
+### `d?config get <key>`
+**You need:** Manage Server
 
-## Configuration commands
+Shows you the value of a configuration key in this server.
 
-**All of these commands require the `Manage Server` permission in your server.** See [Configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration) for more help regarding server-specific configuration.
+### `d?config is_set <key>`
+**You need:** Manage Server
 
-`d?config` is equivalent to `d?cfg` (they are aliases)
+Tells you if a configuration key is set in this server.
 
-| Checks | Usage | Description | Notes/Aliases |
-|:------:|-------|-------------|---------------|
-| M | d?config get <key> | Views the value of a configuration key in this server.
-| M | d?config is_set <key> | Checks if a configuration key is set in this server.
-| M | d?config list | Lists all set configuration keys in this server.
-| M | d?config permitted | Lists permitted configuration keys.
-| M | d?config remove <key> | Removes a set configuration key in this server.
-| M | d?config set <key> [value=on] | Sets a configuration key in this server.
+### `d?config remove <key>`
+**You need:** Manage Server
 
----
+Removes a set configuration key in this server.
 
-## Feedback Commands
+### `d?config set <key> [value=on]`
+**You need:** Manage Server
 
-### `d?feedback submit <hello, ...>`
+Sets a configuration key in this server.
 
-Submits feedback.
-This command will not work (or show) if feedback is disabled globally.
+### `d?config list`
+**You need:** Manage Server
+
+Shows you the list of set configuration keys in this server.
+
+### `d?config permitted`
+**You need:** Manage Server
+
+Shows you the list of permitted configuration keys.
+
+## Feedback
+### `d?feedback submit <text>`
+Submits bot feedback. Use for support, questions, feature requests, suggestions, and more.
+
