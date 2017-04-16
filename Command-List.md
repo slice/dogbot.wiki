@@ -1,7 +1,6 @@
 ## Checks?
 Checks determine who can use a command.
 - `E`: Everyone can use this command!
-- `O`: Only the owner of the bot can use this command!
 - `M`: Moderator (special) command that needs special permissions from you and or the bot. Check the "Notes" column.
 
 ## Usage?
@@ -14,16 +13,11 @@ that it takes nothing, just call the command by itself (type the name in chat)!
 |:------:|-------|-------------|---------------|
 | E | `d?about` | Shows generic information about me, and who made me. |
 | E | `d?command_list` | Gives you a link to this page! |
-| O | `d?update` | Updates my code from GitHub and restarts the bot. |
 | E | `d?github` | Shows Dogbot's GitHub link. |
 | E | `d?oauth` | Shows my OAuth (invite) link. | `d?invite`
-| O | `d?stats` | Shows how many servers, channels, members I can see, and my uptime. |
-| O | ``d?eval `<code>` `` | Evaluates a Python expression. Needs backticks. |
+| E | `d?stats` | Shows how many servers, channels, members I can see, and my uptime. |
 | E | `d?ping` | Ping! |
 | E | `d?prefixes` | Shows my command prefixes. |
-| O | `d?reload <name>` | Reloads an extension. |
-| O | `d?restart` | Restarts the bot. | | `d?reboot`
-| O | `d?shutdown` | Turns off the bot. | | `d?[poweroff,die,getout]`
 | E | `d?dogfact` | Shows you a dog fact! |
 | E | `d?shibe` | Shows you a magnificent Shiba Inu! |
 | E | `d?wacky [someone=yourself]` | Glitches your (or someone else's) avatar into something special. |
@@ -127,37 +121,3 @@ Disables a command in this server.
 
 Submits feedback.
 This command will not work (or show) if feedback is disabled globally.
-
-### **The following commands are only available to the owner of the bot:**
-
-### `d?feedback block <someone>`
-
-Blocks someone from submitting feedback.
-
-### `d?feedback unblock <someone>`
-
-Unblocks someone from submitting feedback.
-
-### `d?feedback delete <feedback_id>`
-
-Deletes a feedback.
-
-### `d?feedback from <someone>`
-
-Shows all feedback from someone.
-
-### `d?feedback purge <someone>`
-
-Deletes all feedback from a specific person.
-
-### `d?feedback recent [n=5]`
-
-Shows recent feedback.
-
-### `d?feedback respond <someone> hello...`
-
-Responds to someone's feedback.
-
-### `d?feedback stats`
-
-Shows feedback statistics.
