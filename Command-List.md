@@ -141,12 +141,12 @@ Unblocks someone from your channel by modifying their permission overwrite. Any 
 
 See [Moderator Log](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log).
 
-### `d?enable`
+### `d?enable <command>`
 **You need:** Dogbot Moderator
 
 Enables a Dogbot command in this server.
 
-### `d?disable`
+### `d?disable <command>`
 **You need:** Dogbot Moderator
 
 Disables a Dogbot command in this server.
