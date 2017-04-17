@@ -24,3 +24,12 @@ You may touch a tag if one of the following conditions are met:
 2. You are the owner of the server.
 3. You created that tag.
 4. You are a [Dogbot Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators).
+
+## Information about tags
+
+If you run `d?tag info <name>`, the bot will show you information about a tag, like:
+
+- When it was created
+- Who created it
+- How many times people used it
+- The actual tag content
