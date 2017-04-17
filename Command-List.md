@@ -92,6 +92,14 @@ Views information about a server-specific tag. See [Tagging](https://github.com/
 
 #### Examples
 - `d?tag info name`: Shows information about a tag named `name`.
+### `d?tag markdown <name>`
+#### Aliases
+- `d?tag raw`
+
+Views the raw Markdown content of a tag.
+
+#### Examples
+- `d?tag markdown name`: Shows the raw Markdown content of a tag named `name`.
 ## Moderation
 ### `d?attentionseek [replace=poop emoji]`
 **You need:** Manage Server
