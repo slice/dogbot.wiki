@@ -11,6 +11,10 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
 - When a member is forcefully unmuted by a moderator (through use of `d?unmute`)
 - When a message is deleted
 
+## Notes
+
+- Messages that have been created by a bot will not be posted to #mod-log if they are deleted, by default. To turn it on, set `modlog_filter_allow_bot`.
+
 ## Easy setup
 
 Run `d?modlog_setup`. This command will create a `#mod-log` channel in your server and will walk you through the process. The bot needs `Manage Channels` and you will need `Manage Server` in order to run this.
