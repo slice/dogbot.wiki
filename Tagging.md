@@ -23,4 +23,4 @@ You may touch a tag if one of the following conditions are met:
 1. You have the "Manage Server" permission.
 2. You are the owner of the server.
 3. You created that tag.
-4. You are a Dogbot Moderator.
+4. You are a [Dogbot Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators).
