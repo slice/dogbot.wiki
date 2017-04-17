@@ -65,6 +65,11 @@ The first definition found is shown, along with an example and its amount of thu
 ### `d?tag <name> [value]`
 Creates, views, or overwrites a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
+#### Examples
+- `tag information This is generic information.`: Creates a tag named `information` with the content "This is generic information."
+
+- `tag hello Hello!`: Creates a tag named `hello` with the content "Hello!"
+
 ### `d?tag delete <name>`
 #### Aliases
 - `d?tag remove`
@@ -75,12 +80,16 @@ Creates, views, or overwrites a server-specific tag. See [Tagging](https://githu
 
 Deletes a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
+#### Examples
+- `tag delete name`: Deletes a tag named `name`.
 ### `d?tag info <name>`
 #### Aliases
 - `d?tag about`
 
 Views information about a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
+#### Examples
+- `tag info name`: Shows information about a tag named `name`.
 ## Moderation
 ### `d?attentionseek [replace=poop emoji]`
 **You need:** Manage Server
