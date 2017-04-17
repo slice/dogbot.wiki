@@ -65,9 +65,9 @@ Creates, views, or overwrites a server-specific tag. See [Tagging](https://githu
 
 ### `d?tag delete <name>`
 #### Aliases
-- `d?tag remove`
-- `d?tag rm`
-- `d?tag del`
+- `d?remove`
+- `d?rm`
+- `d?del`
 
 **You need:** to be able to touch that tag
 
@@ -75,7 +75,7 @@ Deletes a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogb
 
 ### `d?tag info <name>`
 #### Aliases
-- `d?tag about`
+- `d?about`
 
 Views information about a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
