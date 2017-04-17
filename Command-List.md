@@ -129,6 +129,20 @@ Unmutes a muted member prematurely.
 
 Deletes the last `<n>` messages. The command message you sent will be deleted, too.
 
+### `d?purge by <who> <n>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Messages, Read Message History'
+
+Deletes the last `<n>` messages from a specific person.
+
+### `d?purge bot <n>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Messages, Read Message History'
+
+Deletes the last `<n>` messages from bots.
+
 ### `d?mute_setup`
 **You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
 
