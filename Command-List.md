@@ -37,6 +37,8 @@ Gives you a link to/shows you someone's avatar.
 ### `d?calc <expression>`
 Evaluates a simple math expression.
 
+#### Examples
+- `d?calc 1 + 1`: Evaluates `1 + 1`.
 ### `d?earliest`
 Shows you who in this server was the earliest to join Discord.
 
@@ -66,9 +68,9 @@ The first definition found is shown, along with an example and its amount of thu
 Creates, views, or overwrites a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
 #### Examples
-- `tag information This is generic information.`: Creates a tag named `information` with the content "This is generic information."
+- `d?tag information This is generic information.`: Creates a tag named `information` with the content "This is generic information."
 
-- `tag hello Hello!`: Creates a tag named `hello` with the content "Hello!"
+- `d?tag hello Hello!`: Creates a tag named `hello` with the content "Hello!"
 
 ### `d?tag delete <name>`
 #### Aliases
@@ -81,7 +83,7 @@ Creates, views, or overwrites a server-specific tag. See [Tagging](https://githu
 Deletes a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
 #### Examples
-- `tag delete name`: Deletes a tag named `name`.
+- `d?tag delete name`: Deletes a tag named `name`.
 ### `d?tag info <name>`
 #### Aliases
 - `d?tag about`
@@ -89,7 +91,7 @@ Deletes a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogb
 Views information about a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
 
 #### Examples
-- `tag info name`: Shows information about a tag named `name`.
+- `d?tag info name`: Shows information about a tag named `name`.
 ## Moderation
 ### `d?attentionseek [replace=poop emoji]`
 **You need:** Manage Server
