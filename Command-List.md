@@ -50,14 +50,16 @@ Shows you when someone joined this server, and when they registered on Discord.
 
 Randomly picks from your choices.
 
-### `d?jisho <word>`
+### `d?jisho <word/phrase>`
 Searches Jisho (Japanese dictionary) for word definitions.
 
 ### `d?anime <query>`
-Searches MyAnimeList for anime.
+Searches MyAnimeList for anime. If multiple anime are found, you will be prompted to pick from a list.
 
 ### `d?urban <query>`
 Searches UrbanDictionary for word definitions.
+
+The first definition found is shown, along with an example and its amount of thumbs up and thumbs down.
 
 ## Tagging
 ### `d?tag <name> [value]`
