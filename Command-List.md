@@ -59,6 +59,26 @@ Searches MyAnimeList for anime.
 ### `d?urban <query>`
 Searches UrbanDictionary for word definitions.
 
+## Tagging
+### `d?tag <name> [value]`
+Creates, views, or overwrites a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
+
+### `d?tag delete <name>`
+#### Aliases
+- `d?remove`
+- `d?rm`
+- `d?del`
+
+**You need:** to be able to touch that tag
+
+Deletes a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
+
+### `d?tag info <name>`
+#### Aliases
+- `d?about`
+
+Views information about a server-specific tag. See [Tagging](https://github.com/sliceofcode/dogbot/wiki/Tagging).
+
 ## Moderation
 ### `d?attentionseek [replace=poop emoji]`
 **You need:** Manage Server
