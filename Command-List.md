@@ -31,6 +31,9 @@ Shows all of the command prefixes that you can use.
 ### `d?wacky [someone=yourself]`
 Glitches/color shifts someone's avatar badly.
 
+### `d?google <query>`
+Searches Google.
+
 ### `d?avatar [someone=yourself]`
 Gives you a link to/shows you someone's avatar.
 
