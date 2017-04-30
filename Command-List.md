@@ -31,7 +31,14 @@ Shows all of the command prefixes that you can use.
 ### `d?wacky [someone=yourself]`
 Glitches/color shifts someone's avatar badly.
 
+### `d?jumbo <:customemojihere:>`
+Enlarges a custom emoji.
+
 ### `d?google <query>`
+#### Aliases
+- `d?goog`
+- `d?g`
+
 Searches Google.
 
 ### `d?avatar [someone=yourself]`
