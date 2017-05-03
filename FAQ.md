@@ -14,7 +14,7 @@ Check Dogbot's [project page.](https://github.com/sliceofcode/dogbot/projects)
 
 ## How can I request a feature?
 
-Use feedback commands (`d?help feedback`) or open an issue.
+Join the [Dogbot Support](https://discord.gg/3dd7czT) server and voice your opinion.
 
 ## I try to run a command, but it doesn't do anything!
 
