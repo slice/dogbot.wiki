@@ -28,4 +28,4 @@ Check [here](https://github.com/sliceofcode/dogbot/wiki/Configuration) for a lis
 
 ## I need help with Dogbot/I found something wrong with Dogbot.
 
-Submit feedback. Run `d?feedback submit <your text here>`. I'll get back to you as soon as possible, so please allow DMs from server members, so Dogbot can contact you when I resolve your issue. There is also a support server: https://discord.gg/Ucs96UH
+Join the support server: https://discord.gg/3dd7czT
