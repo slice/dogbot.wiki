@@ -247,7 +247,3 @@ Shows you the list of set configuration keys in this server.
 
 Shows you the list of permitted configuration keys.
 
-## Feedback
-### `d?feedback submit <text>`
-Submits bot feedback. Use for support, questions, feature requests, suggestions, and more.
-
