@@ -153,6 +153,45 @@ Deletes the last `<n>` messages from a specific person.
 
 Deletes the last `<n>` messages from bots.
 
+### `d?purge attachments <n>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Messages, Read Message History
+
+Deletes the last `<n>` messages containing attachments.
+
+### `d?purge embeds <n>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Messages, Read Message History
+
+Deletes the last `<n>` messages containing embeds.
+
+### `d?purge dog <n>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** Manage Messages, Read Message History
+
+Deletes the last `<n>` messages from Dogbot.
+
+### `d?who_kicked <user>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** View Audit Logs
+
+Checks the audit log for who kicked a user.
+
+You may only specify the ID of a user, or their username and DiscordTag. The latter looks like `slice#0594`.
+
+### `d?who_banned <user>`
+**You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
+
+**Bot needs:** View Audit Logs
+
+Checks the audit log for who banned a user.
+
+You may only specify the ID of a user, or their username and DiscordTag. The latter looks like `slice#0594`.
+
 ### `d?mute_setup`
 **You need:** [Dog Moderator](https://github.com/sliceofcode/dogbot/wiki/Moderators)
 
