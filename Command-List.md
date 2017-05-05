@@ -19,6 +19,9 @@ Shows my GitHub link.
 
 Shows my OAuth (invitation) link.
 
+### `d?rps <opponent>`
+Plays rock, paper, scissors with somebody.
+
 ### `d?stats`
 Shows my statistics, like how many channels, servers, and server members I can see.
 
