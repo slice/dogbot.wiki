@@ -22,6 +22,12 @@ Shows my OAuth (invitation) link.
 ### `d?rps <opponent>`
 Plays rock, paper, scissors with somebody.
 
+### `d?rps exclude`
+Excludes yourself from RPS games. If people pester you with RPS games, run this command so that people may no longer challenge you in RPS.
+
+### `d?rps include`
+Includes yourself in RPS games. Does the opposite of `rps exclude`.
+
 ### `d?stats`
 Shows my statistics, like how many channels, servers, and server members I can see.
 
