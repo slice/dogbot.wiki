@@ -13,8 +13,8 @@ If you have the `Manage Server` permission, run `d?help config` for more informa
 
 The following pieces of text will be replaced in `welcome_message`:
 
-| Text | Replaced with|
-|------|--------------|
+| Text | Replaced with |
+|------|---------------|
 | `%{mention}` | The mention of the user that joined
 | `%{user}` | `name#discriminator` of the user that joined
 | `%{server}` | The server name
