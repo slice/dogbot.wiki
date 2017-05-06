@@ -16,6 +16,6 @@ The following pieces of text will be replaced in `welcome_message`:
 | Text | Replaced with|
 |------|--------------|
 | `%{mention}` | The mention of the user that joined
-| `%{user}` | The `name#discriminator` of the user that jjoined
+| `%{user}` | `name#discriminator` of the user that joined
 | `%{server}` | The server name
 | `%{id}` | The ID of the user that joined
