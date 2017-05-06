@@ -7,9 +7,8 @@ Dogbot is not a specialized bot. Rather, it is a generic bot. It has many featur
 ## Okay, so what can I do with it?
 
 Type `d?help` in chat. If you need help with a specific command, type `d?help <command name>` in chat for details.
-It is also recommended that you check out the [command list](https://github.com/sliceofcode/dogbot/wiki/Command-List), which is the list of **all commands that people can use**.
 
-## Some commands on the Command List aren't on the bot...they don't work! What gives?
+## Commands work there but not here...they don't work! What gives?
 
 Specific commands will not show unless the bot has permissions to carry out the action that the command is involved in. For example `d?ban` will only work if all of these conditions are true:
 
@@ -18,7 +17,6 @@ Specific commands will not show unless the bot has permissions to carry out the 
 - The bot has the `Ban Members` permission.
 
 If not all of these conditions are true, the command will either 1) Not show in d?help, or 2) Not work for the user.
-Don't worry about memorizing the conditions as they are all laid out in the [command list](https://github.com/sliceofcode/dogbot/wiki/Command-List). Be sure to check the `Notes/Aliases` column if you need help.
  
 ## How do I configure things?
 
