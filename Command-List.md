@@ -7,17 +7,18 @@ Gives you a link to my command page.
 
 ### `d?github`
 #### Aliases
-- `d?git`
 - `d?source`
-- `d?source_code`
 
-Shows my GitHub link.
+Shows my GitHub link, which contains my source code.
 
-### `d?oauth`
+### `d?invite`
 #### Aliases
-- `d?invite`
+- `d?oauth`
 
-Shows my OAuth (invitation) link.
+Shows my invite (OAuth) link.
+
+### `d?say <text>`
+Makes the bot say something.
 
 ### `d?rps <opponent>`
 Plays rock, paper, scissors with somebody.
