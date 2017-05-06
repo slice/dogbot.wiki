@@ -26,7 +26,7 @@ If a command does nothing, these scenarios are possible:
 4. You don't have the proper permissions to do that.
 5. The command is not enabled through a configuration key. Run `d?config permitted` for a list of permitted configuration keys.
 
-For detailed information on commands, check the [Command List](https://github.com/sliceofcode/dogbot/wiki/Command-List).
+For detailed information on commands, run `d?help`.
 If the command does not show when running `d?help`, then scenarios 3 or 4 are taking place.
 
 ## How do I disable a command in my server?
