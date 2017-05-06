@@ -17,6 +17,9 @@ Shows my GitHub link, which contains my source code.
 
 Shows my invite (OAuth) link.
 
+### `d?poll  <conclude_on_votes> <title> <choices...>`
+Creates a poll. The `conclude_on_votes` parameter specifies how many votes are required until the poll ends.
+
 ### `d?say <text>`
 Makes the bot say something.
 
@@ -77,6 +80,9 @@ Searches Jisho (Japanese dictionary) for word definitions.
 
 ### `d?anime <query>`
 Searches MyAnimeList for anime. If multiple anime are found, you will be prompted to pick from a list.
+
+### `d?remind <humantime> <text>`
+Reminds you after a certain amount of time.
 
 ### `d?urban <query>`
 Searches UrbanDictionary for word definitions.
