@@ -23,6 +23,10 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
   - `modlog_notrack_deletes`: Disables message deletion tracking.
   - `modlog_notrack_edits`: Disables message edit tracking.
 
+## Custom channel ID
+
+You can set a custom channel ID if you want Dog to send to a specific channel. Just set the `modlog_channel_id` key.
+
 ## Easy setup
 
 Run `d?modlog_setup`. This command will create a `#mod-log` channel in your server and will walk you through the process. The bot needs `Manage Channels` and you will need `Manage Server` in order to run this.
