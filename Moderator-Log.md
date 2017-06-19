@@ -1,5 +1,3 @@
-![Screenshot of moderator log](http://i.imgur.com/XJ8wEiA.png)
-
 If you have a channel named `mod-log` in your server, Dogbot will automatically post these events in your server in `#mod-log`:
 
 - Members
