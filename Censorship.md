@@ -23,3 +23,13 @@ To view which types of messages are censored, just run `d?cs censoring`. Alterna
 ## Excepting roles from being censored
 
 You may accept roles from being censored. Run `d?cs except <ROLE_ID>`. **Important:** You have to use a role ID. You can see the list of roles in your server with `d?roles`. View exceptions with `d?cs exceptions` and unexcept roles with `d?cs unexcept <ROLE_ID>`.
+
+## Autobanning
+
+You can configure Dogbot to automatically ban those who get censored with these commands:
+
+- `d?cs autoban status` - Makes Dogbot tell you if autobanning is enabled.
+- `d?cs autoban enable` - Enables autobanning.
+- `d?cs autoban disable` - Disables autobanning.
+
+Dogbot automatically attaches a reason to the ban containing which censorship type was violated. **Make sure to grant Dogbot `Ban Members` privileges.** If you don't autobanning will not work!
