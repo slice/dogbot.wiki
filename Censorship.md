@@ -32,4 +32,4 @@ You can configure Dogbot to automatically ban those who get censored with these 
 - `d?cs autoban enable` - Enables autobanning.
 - `d?cs autoban disable` - Disables autobanning.
 
-Dogbot automatically attaches a reason to the ban containing which censorship type was violated. **Make sure to grant Dogbot `Ban Members` privileges.** If you don't autobanning will not work!
+Dogbot automatically attaches a reason to the ban containing which censorship type was violated. **Make sure to grant Dogbot `Ban Members` privileges.** If you don't autobanning will not work! Users with excepted roles are never autobanned.
