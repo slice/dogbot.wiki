@@ -1,3 +1,5 @@
+![](https://b1nzy-is-a.bad-me.me/b98e7a.png)
+
 Censorship is a feature of Dogbot that allows you to make Dogbot automatically delete messages containing things you don't want, like Discord invites and Twitch.tv links.
 
 Censorship is managed with `d?censorship` (also `d?cs`), and requires `Manage Server` in order to use.
