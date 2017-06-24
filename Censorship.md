@@ -24,12 +24,13 @@ To view which types of messages are censored, just run `d?cs censoring`. Alterna
 
 You may accept roles from being censored. Run `d?cs except <ROLE_ID>`. **Important:** You have to use a role ID. You can see the list of roles in your server with `d?roles`. View exceptions with `d?cs exceptions` and unexcept roles with `d?cs unexcept <ROLE_ID>`.
 
-## Autobanning
+## Punishments
 
-You can configure Dogbot to automatically ban those who get censored with these commands:
+You can configure Dogbot to automatically punish those who violate a censorship filter.
 
-- `d?cs autoban status` - Makes Dogbot tell you if autobanning is enabled.
-- `d?cs autoban enable` - Enables autobanning.
-- `d?cs autoban disable` - Disables autobanning.
+Each censorship type can be assigned a punishment. Available punishments:
 
-Dogbot automatically attaches a reason to the ban containing which censorship type was violated. **Make sure to grant Dogbot `Ban Members` privileges.** If you don't autobanning will not work! Users with excepted roles are never autobanned.
+- `ban` - Bans the user.
+- `kick` - Kicks the user.
+
+To view commands that manage punishments, run `d?help censorship punish` (or `d?help cs p` for short). Each censorship type can have a punishment attached to it. When someone violates a censorship filter, the bot will fetch which punishment is assigned to that certain filter, and carry out the punishment. If a censorship type has no punishment attached to it, no action is taken other than the message getting deleted. A censorship type can only have one punishment attached to it at a time.
