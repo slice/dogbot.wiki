@@ -13,6 +13,7 @@ You may also view the full list of censorship types with the `d?cs list` command
 - `videosites` - Censors `twitch.tv`/`youtube.com` links.
   - **IMPORTANT NOTE:** This censors **ALL** YouTube links, including videos. Use this sparely as users may want to share YouTube videos in your server.
   - Use case: Users may advertise their Twitch stream, or YouTube channel.
+- `zalgo` - Censors Zalgo Unicode characters.
 
 ## Using censorship
 
