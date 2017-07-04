@@ -14,6 +14,8 @@ You may also view the full list of censorship types with the `d?cs list` command
   - **IMPORTANT NOTE:** This censors **ALL** YouTube links, including videos. Use this sparely as users may want to share YouTube videos in your server.
   - Use case: Users may advertise their Twitch stream, or YouTube channel.
 - `zalgo` - Censors Zalgo Unicode characters.
+- `medialinks` - Restricts links to media files (videos, GIFs, and pictures). **This is a very strict filter, and will restrict even if links aren't blue. Even `a.a/a.png` can trigger it.**
+- `executablelinks` - Restricts links to executable links (scripts, EXEs, etc.). **This is a very strict filter, and will restrict even if links aren't blue. Even `a.a/a.exe` can trigger it.**
 
 ## Using censorship
 
