@@ -12,6 +12,7 @@ If you have the `Manage Server` permission, run `d?help config` for more informa
 | modlog_channel_id | The channel ID. | Sets the channel to send modlog entries to, instead of `#mod-log`.
 | welcome_message | The welcome message (formattable). | The welcome message that greets people when they enter the server.
 | pollr_announce | | Makes the bot announce bans Pollr-style in a text channel named `#bans`. If Dogbot has access to the Audit Log, information from it is used to display the reason (if applicable) and the person responsible.
+| log_all_message_events | | Makes Dogbot log all message events, even in what Dogbot considers 'private channels' (channels that are not accessible by @everyone).
 
 ## Welcome message formatting
 
