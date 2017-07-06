@@ -15,6 +15,7 @@ Dogbot has music! It's free (FOR NOW).
 - **Queue and State:**
   - `d?m np` — Shows the now playing song.
   - `d?m queue` — Shows upcoming songs. **Doesn't show the current song.** Use `d?m np` for that.
+  - `d?m loop` — Toggles Dogbot looping this song forever.
 - **Stopping and starting:**
   - `d?m stop` — Makes Dogbot stop playing music, and empties the queue.
   - `d?m pause` — Pauses the music.
