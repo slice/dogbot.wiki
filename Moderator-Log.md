@@ -1,8 +1,14 @@
+![](https://this.is-a.dog/101fe1.png)
+
 If you have a channel named `mod-log` in your server, Dogbot will automatically post these events in your server in `#mod-log`:
 
 - Members
   - When a member joins
   - When a member is removed (kicked, banned, left, etc.)
+  - When a member changes their username or nickname
+- Voice
+  - When a member joins or leaves a voice channel
+  - When a member is moves (or is moved) from a voice channel to another
 - Message actions
   - When a message is deleted (toggleable by configuration)
   - When a message is edited (toggleable by configuration)
@@ -17,7 +23,3 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
 ## Custom channel ID
 
 You can set a custom channel ID if you want Dog to send to a specific channel. Just set the `modlog_channel_id` key.
-
-## Easy setup
-
-Run `d?modlog_setup`. This command will create a `#mod-log` channel in your server and will walk you through the process. The bot needs `Manage Channels` and you will need `Manage Server` in order to run this.
