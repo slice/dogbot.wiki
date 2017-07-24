@@ -5,7 +5,7 @@ If you have the `Manage Server` permission, run `d?help config` for more informa
 | woof_command_enabled | | Enables `d?woof`.
 | unmute_announce | | Announces unmutes in the same channel that you muted them.
 | mutesetup_disallow_read | | Disallows `Send Messages` when running `d?mute_setup`.
-| invisible_announce | | Bugs people who talks while being invisible.
+| invisible_nag | | Bugs people who talk while being invisible.
 | modlog_filter_allow_bot | | Allows messages deleted by bots to be visible in the moderator log.
 | modlog_notrack_deletes | | Disables message deletion from being tracked in the moderator log. 
 | modlog_notrack_edits | | Disables message edits from being tracked in the moderator log.
