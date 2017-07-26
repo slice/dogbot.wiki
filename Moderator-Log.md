@@ -1,4 +1,5 @@
 ![](https://this.is-a.dog/101fe1.png)
+![](https://my.mixtape.moe/tvcptk.png)
 
 If you have a channel named `mod-log` in your server, Dogbot will automatically post these events in your server in `#mod-log`:
 
