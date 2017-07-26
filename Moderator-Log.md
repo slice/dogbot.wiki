@@ -1,5 +1,7 @@
 ![](https://this.is-a.dog/101fe1.png)
 ![](https://my.mixtape.moe/tvcptk.png)
+![](https://my.mixtape.moe/qqkbuz.png)
+![](https://my.mixtape.moe/hvmuaa.png)
 
 If you have a channel named `mod-log` in your server, Dogbot will automatically post these events in your server in `#mod-log`:
 
@@ -8,6 +10,7 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
   - When a member is removed (kicked, banned, left, etc.)
     - When a member gets banned or kicked
   - When a member changes their username or nickname
+  - When a member automatically gains roles
 - Voice
   - When a member joins or leaves a voice channel
   - When a member is moves (or is moved) from a voice channel to another
@@ -22,6 +25,16 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
 - It is possible to not track message deletes and edits with these [configuration](https://github.com/sliceofcode/dogbot/wiki/Configuration) keys:
   - `modlog_notrack_deletes`: Disables message deletion tracking. Message bulk deletions are always tracked regardless of configuration.
   - `modlog_notrack_edits`: Disables message edit tracking.
+
+## Decorators
+
+### New members
+
+A `NEW!` :new: emoji appears next to `user joined` messages if that user has been a member of Discord for less than a week.
+
+### Member bouncing
+
+A basketball 🏀 emoji appears next to `user left` messages if the user has been a member of the server for less than 25 minutes.
 
 ## Custom channel ID
 
