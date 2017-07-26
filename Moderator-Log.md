@@ -1,8 +1,3 @@
-![](https://this.is-a.dog/101fe1.png)
-![](https://my.mixtape.moe/tvcptk.png)
-![](https://my.mixtape.moe/qqkbuz.png)
-![](https://my.mixtape.moe/hvmuaa.png)
-
 If you have a channel named `mod-log` in your server, Dogbot will automatically post these events in your server in `#mod-log`:
 
 - Members
@@ -47,3 +42,11 @@ Ban detection functions without any additional permissions. If the bot can view 
 ## Kick detection
 
 Kick detection only works if the bot can view the audit log. If a user gets kicked and the bot cannot view the audit log, then it stays as a `user left` message. If the bot finds out that the user was kicked, the responsible user and reason is edited into the message.
+
+## Screenshots
+
+![](https://this.is-a.dog/101fe1.png)
+![](https://my.mixtape.moe/tvcptk.png)
+![](https://my.mixtape.moe/qqkbuz.png)
+![](https://my.mixtape.moe/hvmuaa.png)
+![](https://my.mixtape.moe/specmi.png)
