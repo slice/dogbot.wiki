@@ -1,3 +1,5 @@
+![](https://my.mixtape.moe/specmi.png)
+
 If you have a channel named `mod-log` in your server, Dogbot will automatically post these events in your server in `#mod-log`:
 
 - Members
@@ -49,4 +51,3 @@ Kick detection only works if the bot can view the audit log. If a user gets kick
 ![](https://my.mixtape.moe/tvcptk.png)
 ![](https://my.mixtape.moe/qqkbuz.png)
 ![](https://my.mixtape.moe/hvmuaa.png)
-![](https://my.mixtape.moe/specmi.png)
