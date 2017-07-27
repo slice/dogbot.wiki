@@ -42,7 +42,7 @@ You can also chain flags. Multiple flags will be filter the output of `d?archive
 d?archive user 50 --mention-count=3 --deleted
 ```
 
-That command will only show messages by `user` that mention 3 people, and have been deleted at some point
+That command will only show messages by `user` that mention 3 people, and have been deleted at some point.
 
 ## Flag list
 
