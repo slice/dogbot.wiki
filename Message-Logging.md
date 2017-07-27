@@ -77,3 +77,12 @@ d?archive user 50 --show-ids --show-attachments
 ```
 
 Shows `user`'s last 50 messages, with message IDs and attachments.
+
+## Example output
+
+```
+E  17-07-27 19:31 ab
+```
+
+1 message that was edited at some point. It was posted on July 27, 2017. The message's contents is `ab`.
+By default, the bot shows the _new contents_, meaning if the message was edited (like above), the new contents show instead of the old content. To show old content instead, specify the `--always-show-original` flag.
