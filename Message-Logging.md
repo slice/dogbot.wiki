@@ -18,6 +18,10 @@ d?archive user 50
 
 That command will fetch `user`'s last 50 messages and display them to you. You can refer to users by ID, mention, username, or `username#discriminator`.
 
+### Truncation
+
+When messages are displayed, they are truncated to 1,500 characters. If a message is truncated, `...` will be at the end.
+
 ## Flags
 
 You can vastly customize the output of `d?archive` by specifying **flags**. Flags are easy! To specify a flag, type `--` then the name of the flag, like so:
