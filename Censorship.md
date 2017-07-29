@@ -16,6 +16,8 @@ You may also view the full list of censorship types with the `d?cs list` command
 - `zalgo` - Censors Zalgo Unicode characters.
 - `medialinks` - Restricts links to media files (videos, GIFs, and pictures). **This is a very strict filter, and will restrict even if links aren't blue. Even `a.a/a.png` can trigger it.**
 - `executablelinks` - Restricts links to executable links (scripts, EXEs, etc.). **This is a very strict filter, and will restrict even if links aren't blue. Even `a.a/a.exe` can trigger it.**
+- `caps` - Censors messages with 10 or more consecutive capital Latin alphabet letters. (A-Z)
+- `crash_text` - Censors messages that contain glyphs that will crash clients.
 
 ## Using censorship
 
