@@ -42,17 +42,10 @@ That command will only show messages by `user` that mention a user with an ID of
 
 You can also chain flags. Multiple flags will be filter the output of `d?archive` just how you want it.
 
-```
-d?archive user 50 --mention-count=3 --deleted
-```
-
-That command will only show messages by `user` that mention 3 people, and have been deleted at some point.
-
 ## Flag list
 
 - `--contains=heck` Only accepts messages that contain `heck` somewhere inside.
 - `--mentions=123` Only accepts messages that mention an ID of `123`.
-- `--mention-count=3` Only accepts messages that contains exactly `3` mentions.
 - `--channel=123` Only accepts messages that were sent in a channel with an ID of `123`.
 - `--edited` Only accepts messages that were edited at some point.
 - `--deleted` Only accepts messages that were deleted at some point.
@@ -60,7 +53,7 @@ That command will only show messages by `user` that mention 3 people, and have b
   **This is not about command flags that you type.** Before each line in `d?archive` output, there are characters
   that specify attributes about that message. A `D` flag means that message was deleted, a `E` flag means that
   message was edited. Both `D` and `A` means that the message was edited at some point, then deleted at some point.
-- `--always-show-original` Makes the bot always show original messages. By default, if a logged message is edited,
+- `--show-original` Makes the bot show original messages. By default, if a logged message is edited,
   the new, edited message takes priority over the old message. By specifying this flag, the bot will always show
   the original message on edited messages.
 - `--hide-dates` Makes the bot hide timestamps in the output.
@@ -89,4 +82,4 @@ E  17-07-27 19:31 ab
 ```
 
 1 message that was edited at some point. It was posted on July 27, 2017. The message's contents is `ab`.
-By default, the bot shows the _new contents_, meaning if the message was edited (like above), the new contents show instead of the old content. To show old content instead, specify the `--always-show-original` flag.
+By default, the bot shows the _new contents_, meaning if the message was edited (like above), the new contents show instead of the old content. To show old content instead, specify the `--show-original` flag.
