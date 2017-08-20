@@ -8,6 +8,7 @@ If you have a channel named `mod-log` in your server, Dogbot will automatically 
     - When a member gets banned or kicked
   - When a member changes their username or nickname
   - When a member automatically gains roles
+  - When a member gets added or removed from a role
 - Voice
   - When a member joins or leaves a voice channel
   - When a member is moves (or is moved) from a voice channel to another
