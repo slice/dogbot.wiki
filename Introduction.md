@@ -2,28 +2,34 @@ Hi! This page should tell you more about Dogbot.
 
 ## What's Dogbot for?
 
-Dogbot is not a specialized bot. Rather, it is a generic bot. It has many features, ranging from moderation to Fun commands that serve no purpose.
+Dogbot is not a specialized bot. Rather, it is a generic bot.
+It has many features, ranging from moderation to fun commands that serve
+no purpose.
 
 ## Okay, so what can I do with it?
 
-Type `d?help` in chat. If you need help with a specific command, type `d?help <command name>` in chat for details.
+Type `d?help` in chat. If you need help with a specific command,
+type `d?help <command name>` in chat for details.
 
 ## Commands work there but not here...they don't work! What gives?
 
-Specific commands will not show unless the bot has permissions to carry out the action that the command is involved in. For example `d?ban` will only work if all of these conditions are true:
+Specific commands will not show unless the bot has permissions to carry out the
+action that the command is involved in. For example `d?ban` will only work if
+all of these conditions are true:
 
-- The command is not being used in private message.
+- The command is not being used in a DM.
 - The person running the command has the `Ban Members` permission.
 - The bot has the `Ban Members` permission.
 
-If not all of these conditions are true, the command will either 1) Not show in d?help, or 2) Not work for the user.
- 
+If not all of these conditions are true, the command will either
+1) Not show in d?help, or 2) Not work for the user.
+
 ## How do I configure things?
 
-Go [here](https://github.com/sliceofcode/dogbot/wiki/Command-List#configuration-commands) for a list of the configuration commands. You need the `Manage Server` permission in order to run the configuration commands. If you don't feel like staring at the list, here's a rundown.
+Go [here](https://github.com/slice/dogbot/wiki/Command-List#configuration-commands) for a list of the configuration commands. You need the `Manage Server` permission in order to run the configuration commands. If you don't feel like staring at the list, here's a rundown.
 
-Check [here](https://github.com/sliceofcode/dogbot/wiki/Configuration) for a list of configurable keys and what they do.
+Check [here](https://github.com/slice/dogbot/wiki/Configuration) for a list of configurable keys and what they do.
 
 ## I need help with Dogbot/I found something wrong with Dogbot.
 
-Join the support server: https://discord.gg/3dd7czT
+Join the support server: https://discord.gg/MyZrpF4

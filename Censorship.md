@@ -31,7 +31,7 @@ You may also view the full list of censorship types with the `d?cs list` command
 By default, nothing is censored. In order to censor something, you must run
 `d?cs censor <TYPE>`. For example, `d?cs censor invites`. When Dogbot comes
 across a message that should be censored, it is automatically deleted, and
-sent to the [modlog](https://github.com/sliceofcode/dogbot/wiki/Moderator-Log),
+sent to the [modlog](https://github.com/slice/dogbot/wiki/Moderator-Log),
 if properly set up. To reverse censorship, just do `d?cs uncensor <TYPE>`.
 
 To view which types of messages are censored, just run `d?cs censoring`.

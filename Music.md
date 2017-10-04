@@ -1,4 +1,4 @@
-Dogbot has music! It's free (FOR NOW).
+Dogbot has music! It's only available to donators.
 
 ## Commands
 

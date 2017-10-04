@@ -1,3 +1,3 @@
-# hi
+# Hello!
 
-This is Dogbot's wiki.
+This is Dogbot's official wiki.
