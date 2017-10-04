@@ -1,5 +1,3 @@
-# Gatekeeper
-
 Gatekeeper is a versatile feature of Dogbot that allows you to block users
 from entering your server under times of stress.
 
