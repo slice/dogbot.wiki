@@ -9,13 +9,16 @@ In a private channel (preferably where your other moderators can chat), type
 `d?gk enable`. This will enable Gatekeeper. New member joins will be broadcasted
 to the channel you enabled Gatekeeper in.
 
+Disable Gatekeeper with `d?gk disable`. Make sure you have reactions enabled, as
+Dogbot will ask for confirmation with them.
+
 ## Configuring Gatekeeper
 
 Right now, Gatekeeper won't do anything except for broadcast joins. You'll have
 to configure it to add **checks**. Checks allow you to limit who can join your
 server based on arbitrary criteria.
 
-## Checks
+## Settings/Check List
 
 You can also view the full list of settings in Discord. Just type:
 `d?gk settings`.
@@ -38,6 +41,9 @@ every check.
 - **`username_regex`**: Blocks usernames that match a regex. The associated
   value should be the regex.
   - **Associated value:** The regex to search for in the username.
+
+You can remove a setting/check with `d?gk unset <setting name>` (this includes
+the bounce message).
 
 ## Bounce message
 
@@ -67,3 +73,8 @@ Here's what it will look like to users who get kicked out:
 
 Keep in mind that bounced users might have DMs disabled by default, meaning
 that they won't get a message at all.
+
+## Status
+
+Not sure if Gatekeeper is enabled, or what your settings are? Type
+`d?gk status` for some insight on what's going on.
